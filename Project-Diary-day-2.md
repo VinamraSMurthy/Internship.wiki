@@ -1,4 +1,6 @@
-# Day 2
-* Made a google search about data extraction from application forms.
-* Went through the page and made notes.
-* Watched Youtube videos about text extraction from forms .
+### [21- February-2022-Day 01]
+* Git 
+    * Install Git
+    * Git config
+    * Created a repo and pushed files inside.
+
