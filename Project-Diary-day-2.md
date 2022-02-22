@@ -2,5 +2,5 @@
 * Git 
     * Install Git
     * Git config
-    * Created a repo and pushed files inside.
+    * Performed basic git operations.
 
